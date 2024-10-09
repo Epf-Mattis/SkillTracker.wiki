@@ -1,7 +1,8 @@
  **Objectif du projet**
+
 "SkillTracker" est une application web conçue pour permettre aux étudiants en développement web de suivre, gérer et documenter l’acquisition de compétences techniques, que ce soit en back-end (Node.js, Express) ou en front-end (React). Cette plateforme vise à offrir aux étudiants un espace où ils peuvent visualiser leur progression, planifier des objectifs d’apprentissage, et s’auto-évaluer via des quiz. En plus de renforcer leurs connaissances, SkillTracker aide à structurer l’apprentissage en leur fournissant des outils interactifs et visuels pour suivre leurs progrès de manière efficace.
 
-Objectifs clés du projet :
+***Objectifs clés du projet*** :
 
 - Suivi des compétences : Documenter et mettre à jour les niveaux d'avancement dans différentes compétences en développement web.
 - Planification des objectifs : Définir des objectifs d’apprentissage pour chaque compétence et recevoir des rappels.
