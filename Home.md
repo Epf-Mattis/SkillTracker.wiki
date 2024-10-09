@@ -2,22 +2,22 @@
 
 "SkillTracker" est une application web conçue pour permettre aux étudiants en développement web de suivre, gérer et documenter l’acquisition de compétences techniques, que ce soit en back-end (Node.js, Express) ou en front-end (React). Cette plateforme vise à offrir aux étudiants un espace où ils peuvent visualiser leur progression, planifier des objectifs d’apprentissage, et s’auto-évaluer via des quiz. En plus de renforcer leurs connaissances, SkillTracker aide à structurer l’apprentissage en leur fournissant des outils interactifs et visuels pour suivre leurs progrès de manière efficace.
 
-***Objectifs clés du projet*** :
+### ***Objectifs clés du projet*** :
 
 - Suivi des compétences : Documenter et mettre à jour les niveaux d'avancement dans différentes compétences en développement web.
 - Planification des objectifs : Définir des objectifs d’apprentissage pour chaque compétence et recevoir des rappels.
 - Visualisation des progrès : Afficher les progrès via des tableaux de bord avec des graphiques et des barres de progression.
 - Auto-évaluation : Tester les connaissances avec des quiz dynamiques qui influencent l’évaluation des compétences.
 
-**Technologies utilisées** : SkillTracker est développé à l’aide des technologies suivantes :
+### **Technologies utilisées** : SkillTracker est développé à l’aide des technologies suivantes :
 
- ***Back-End*** :
+ ###***Back-End*** :
 
 - Node.js : Pour le serveur côté back-end, permettant de gérer les requêtes et la logique métier.
 - Express : Un framework minimaliste pour Node.js, utilisé pour créer une API RESTful qui gère les compétences, les objectifs, et les résultats des quiz.
 - SQLite : Une base de données légère pour stocker les compétences, leur progression et les objectifs d’apprentissage de manière persistante.
 
- ***Front-End*** :
+ ###***Front-End*** :
 
 - React : Pour la création de l’interface utilisateur réactive et interactive, permettant aux étudiants de visualiser leurs progrès, ajouter des compétences et interagir avec l’application.
 - Shadcn/ui : Pour la visualisation des données sous forme de graphiques et barres de progression.
