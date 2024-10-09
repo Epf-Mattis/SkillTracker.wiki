@@ -46,7 +46,7 @@ Prettier : Pour le formatage et la qualité du code.
      - Détailler l'architecture du back-end, les routes API principales, et comment gérer la base de données SQLite... (A faire)
      - **Routes API** :
        (A faire)
-<img width="481" alt="image" src="https://github.com/user-attachments/assets/5a978e57-822c-4cc7-8445-d32d36c74868">
+     <img width="481" alt="image" src="https://github.com/user-attachments/assets/5a978e57-822c-4cc7-8445-d32d36c74868">
 
    - #### **Front-End (React)** : 
      - Structure du tableau de bord pour suivre les compétences, visualiser les progrès, et gérer les objectifs.
