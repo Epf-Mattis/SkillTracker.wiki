@@ -11,13 +11,13 @@
 
 ### **Technologies utilisées** : SkillTracker est développé à l’aide des technologies suivantes :
 
- ###***Back-End*** :
+ ### ***Back-End*** :
 
 - Node.js : Pour le serveur côté back-end, permettant de gérer les requêtes et la logique métier.
 - Express : Un framework minimaliste pour Node.js, utilisé pour créer une API RESTful qui gère les compétences, les objectifs, et les résultats des quiz.
 - SQLite : Une base de données légère pour stocker les compétences, leur progression et les objectifs d’apprentissage de manière persistante.
 
- ###***Front-End*** :
+ ### ***Front-End*** :
 
 - React : Pour la création de l’interface utilisateur réactive et interactive, permettant aux étudiants de visualiser leurs progrès, ajouter des compétences et interagir avec l’application.
 - Shadcn/ui : Pour la visualisation des données sous forme de graphiques et barres de progression.
