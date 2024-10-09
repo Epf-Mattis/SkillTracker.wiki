@@ -45,7 +45,7 @@ Prettier : Pour le formatage et la qualité du code.
        (A faire)
    - #### **Front-End (React)** : 
      - Structure du tableau de bord pour suivre les compétences, visualiser les progrès, et gérer les objectifs.
-     - Composants principaux :
+     - **Composants principaux** :
        (A faire)
 
 ## **Fonctionnalités**
