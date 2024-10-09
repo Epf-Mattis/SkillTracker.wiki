@@ -22,22 +22,22 @@
 - React : Pour la création de l’interface utilisateur réactive et interactive, permettant aux étudiants de visualiser leurs progrès, ajouter des compétences et interagir avec l’application.
 - Shadcn/ui : Pour la visualisation des données sous forme de graphiques et barres de progression.
 
- ***Outils supplémentaires*** :
+ ### ***Outils supplémentaires*** :
 
 npm : Pour la gestion des dépendances.
 Prettier : Pour le formatage et la qualité du code.
 
- **Prérequis**
+## **Prérequis**
    - **Environnement de développement** : Node.js, npm ou yarn, SQLite, et un éditeur de texte comme Visual Studio Code.
    - **Versions requises** : Spécifier les versions recommandées pour Node.js, React, et toute autre dépendance.
 
- **Installation**
+## **Installation**
    - **Clonage du repo** : Instructions pour cloner le projet à partir de GitHub.
    - **Installation des dépendances** : Utiliser `npm install` pour installer les dépendances nécessaires.
    - **Configuration de la base de données** : Expliquer comment configurer SQLite pour stocker les compétences et objectifs.
 
- **Structure du projet**
-   - **Back-End (Node.js + Express + SQLite)** : 
+## **Structure du projet**
+   - #### **Back-End (Node.js + Express + SQLite)** : 
      - Détailler l'architecture du back-end, les routes API principales, et comment gérer la base de données SQLite.
      - **Routes API** :
        - `POST /skills` : Ajouter une compétence.
@@ -48,7 +48,7 @@ Prettier : Pour le formatage et la qualité du code.
          - `POST /goals` : Ajouter un objectif.
          - `GET /goals` : Récupérer les objectifs.
          - `PUT /goals/:id` : Marquer un objectif comme atteint.
-   - **Front-End (React)** : 
+   - #### **Front-End (React)** : 
      - Structure du tableau de bord pour suivre les compétences, visualiser les progrès, et gérer les objectifs.
      - Composants principaux :
        - Composant "Compétences" pour afficher et gérer les compétences.
@@ -56,35 +56,18 @@ Prettier : Pour le formatage et la qualité du code.
        - Composant "Quiz" pour tester les connaissances.
      - Explication des hooks utilisés pour la gestion d’état dans React.
 
- **Fonctionnalités**
+## **Fonctionnalités**
    - **Suivi des compétences** : Comment ajouter, modifier et supprimer des compétences, avec une explication de l'interface utilisateur.
    - **Planification des objectifs** : Comment définir et suivre des objectifs, et la gestion des notifications de rappel.
    - **Visualisation des progrès** : Explication de la visualisation graphique (barres de progression) des compétences.
    - **Quiz** : Détails sur la fonctionnalité des quiz pour évaluer les compétences, avec un exemple de quiz dynamique.
 
-### 6. **Contribution**
-   - **Comment contribuer** : Les étapes pour forker le projet, créer une nouvelle branche, soumettre des PRs, etc.
-   - **Guidelines de code** : Les conventions de codage, formatage des commits, etc.
-   - **Outils de développement** : Outils utilisés pour le développement (eslint, prettier, etc.).
+## **Liens utiles**
+   - Documentation React.js : https://legacy.reactjs.org/docs/getting-started.html
+   - Documentation Express.js : https://expressjs.com/fr/guide/routing.html
+   - Documentation Node.js : https://nodejs.org/docs/latest/api/
+   - Documentation SQLite : https://www.sqlite.org/docs.html
+   - Documentation Shadcn/ui : https://ui.shadcn.com/docs
 
-### 7. **Tests**
-   - **Tests unitaires et d'intégration** : Explication des tests disponibles et comment les exécuter (par exemple, avec Jest pour le front-end ou Mocha pour le back-end).
-   - **Commandes pour les tests** : `npm test`, `npm run test:back` ou autre.
 
-### 8. **Déploiement**
-   - **Déploiement local** : Instructions pour déployer l’application en local.
-   - **Déploiement en production** : Si applicable, décrire le processus de déploiement sur une plateforme comme Heroku, Netlify ou Vercel.
 
-### 9. **Roadmap**
-   - Plan des futures fonctionnalités prévues (par exemple, ajout de nouveaux types de quiz, intégration d’une API externe, etc.).
-
-### 10. **FAQ**
-   - Réponses aux questions fréquentes concernant l’utilisation de la plateforme, la configuration, ou les erreurs courantes.
-
-### 11. **Licence**
-   - Mentionner la licence du projet, comme MIT ou GPL.
-
-### 12. **Liens utiles**
-   - Ajouter des liens vers la documentation officielle de React, Node.js, SQLite, ou d'autres ressources utiles.
-
-Ce wiki fournira une documentation claire et utile pour les utilisateurs et les contributeurs à ton projet.
