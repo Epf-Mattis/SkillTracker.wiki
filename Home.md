@@ -9,7 +9,7 @@
 - Visualisation des progrès : Afficher les progrès via des tableaux de bord avec des graphiques et des barres de progression.
 - Auto-évaluation : Tester les connaissances avec des quiz dynamiques qui influencent l’évaluation des compétences.
 
-### **Technologies utilisées** : SkillTracker est développé à l’aide des technologies suivantes :
+### **Technologies utilisées** : 
 
  ### ***Back-End*** :
 
@@ -38,23 +38,13 @@ Prettier : Pour le formatage et la qualité du code.
 
 ## **Structure du projet**
    - #### **Back-End (Node.js + Express + SQLite)** : 
-     - Détailler l'architecture du back-end, les routes API principales, et comment gérer la base de données SQLite.
+     - Détailler l'architecture du back-end, les routes API principales, et comment gérer la base de données SQLite... (A faire)
      - **Routes API** :
-       - `POST /skills` : Ajouter une compétence.
-       - `GET /skills` : Récupérer toutes les compétences.
-       - `PUT /skills/:id` : Mettre à jour une compétence.
-       - `DELETE /skills/:id` : Supprimer une compétence.
-       - **Objectifs** :
-         - `POST /goals` : Ajouter un objectif.
-         - `GET /goals` : Récupérer les objectifs.
-         - `PUT /goals/:id` : Marquer un objectif comme atteint.
+       (A faire)
    - #### **Front-End (React)** : 
      - Structure du tableau de bord pour suivre les compétences, visualiser les progrès, et gérer les objectifs.
      - Composants principaux :
-       - Composant "Compétences" pour afficher et gérer les compétences.
-       - Composant "Objectifs" pour ajouter et suivre les objectifs d'apprentissage.
-       - Composant "Quiz" pour tester les connaissances.
-     - Explication des hooks utilisés pour la gestion d’état dans React.
+       (A faire)
 
 ## **Fonctionnalités**
    - **Suivi des compétences** : Comment ajouter, modifier et supprimer des compétences, avec une explication de l'interface utilisateur.
