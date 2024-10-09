@@ -8,7 +8,7 @@ Objectifs clés du projet :
 - Visualisation des progrès : Afficher les progrès via des tableaux de bord avec des graphiques et des barres de progression.
 - Auto-évaluation : Tester les connaissances avec des quiz dynamiques qui influencent l’évaluation des compétences.
 
-   - **Technologies utilisées** : SkillTracker est développé à l’aide des technologies suivantes :
+**Technologies utilisées** : SkillTracker est développé à l’aide des technologies suivantes :
 
 ***Back-End*** :
 
