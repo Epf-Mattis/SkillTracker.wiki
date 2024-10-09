@@ -30,7 +30,10 @@ npm : Pour la gestion des dépendances.
 Prettier : Pour le formatage et la qualité du code.
 
 ## **Prérequis**
-   - **Environnement de développement** : Node.js, npm ou yarn, SQLite, et un éditeur de texte comme Visual Studio Code.
+   - **Environnement de développement** : Node.js, npm , SQLite, et un éditeur de texte comme Visual Studio Code.
+      - [Node.js](https://nodejs.org/) (version 14 ou supérieure)
+      - [MySQL](https://www.mysql.com/) (version 5.7 ou supérieure)
+      - [Git](https://git-scm.com/)
    - **Versions requises** : Spécifier les versions recommandées pour Node.js, React, et toute autre dépendance.
 
 ## **Installation**
